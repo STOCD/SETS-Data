@@ -1,6 +1,12 @@
 # SETS-Data
-The [release page](https://github.com/STOCD/SETS-Data/releases) contains compressed versions of the cargo data and images. **Ship
-images are not yet usable!** Download the archives and place them in your `.config` folder
-(replacing the existing `cargo` and `images` folder). Make sure to delete your `cache` folder in
-order for the new cargo data to be available immediately. This is a temporary solution until this
-cache is properly integrated into the SETS app.
+This repository contains a backup of the data required by [SETS](https://github.com/STOCD/SETS)
+(the STO Equipment and Trait Selector) in case the original source of the data,
+[the wiki](https://stowiki.net), is not available. SETS automatically falls back to requesting data
+from this repository when the wiki is unavailable.
+
+You can manually insert this data into your SETS configuration by downloading the entire repository
+and placing it into your SETS configuration folder.
+
+Configuration folder locations:
+- Linux: `$XDG_CONFIG_HOME/SETS` or `$HOME/.config/SETS`, if not available, then: `$HOME/.sets`
+- Windows: `%APPDATA%\SETS`, if not available, then: `%USERPROFILE%\SETS`
